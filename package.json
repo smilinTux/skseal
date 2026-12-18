@@ -4,6 +4,16 @@
   "description": "SKSeal - Sovereign document signing and sealing. PGP-backed, legally binding, no middleman. Hardware token support and P2P co-signing.",
   "main": "index.js",
   "types": "index.d.ts",
+  "bin": {
+    "skseal-js": "bin/cli.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
   "keywords": [
     "skseal",
     "signing",
