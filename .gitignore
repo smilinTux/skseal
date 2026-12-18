@@ -9,3 +9,6 @@ build/
 .pytest_cache/
 .ruff_cache/
 .venv/
+
+# Node (web/ client); install with npm ci, never commit
+node_modules/
